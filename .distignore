@@ -16,3 +16,7 @@ composer.json
 composer.lock
 vendor
 node_modules
+
+# Aucun fichier Markdown dans le paquet de distribution.
+*.md
+*.markdown
